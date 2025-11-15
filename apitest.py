@@ -11,6 +11,8 @@ from datetime import datetime
 
 try:
     import google.generativeai as genai
+import utils.transport
+import utils.session
 except ImportError:
     print("Error: google-generativeai package not installed.")
     print("Install it with: pip install google-generativeai")
